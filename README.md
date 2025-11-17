@@ -197,43 +197,6 @@ unsigned long redMax = 890;
 // ... similar for green and blue
 ```
 
-## Notes
-
-- Ensure all file paths in setup scripts are updated for your environment
-- The original README mentioned "we are noobs" - this project shows great learning!
-- TLS certificates must be properly configured for secure communication
-- Test color sensor calibration in your lighting conditions
-
-## Course Information
-
-Project for: **CG2111 - Engineering Principles and Practice II**  
-Team: **B03-6B**
-
-## Future Improvements
-
-- Add autonomous navigation algorithms
-- Implement SLAM with RPLidar
-- Enhanced obstacle avoidance logic
-- Web-based control interface
-- Battery monitoring system
-
-## Troubleshooting
-
-**Arduino not responding:**
-- Check serial port connection
-- Verify baud rate matches
-- Wait 2 seconds after connection for Arduino reboot
-
-**TLS connection fails:**
-- Verify certificates are in correct directories
-- Check server is running on correct port (5001)
-- Ensure firewall allows connection
-
-**Color sensor inaccurate:**
-- Recalibrate using calibration sketch
-- Ensure consistent distance (10-13 cm)
-- Check lighting conditions
-
 ## License
 
 Educational project for NUS CG2111 course.
